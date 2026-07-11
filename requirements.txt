@@ -1,0 +1,5 @@
+from pathlib import Path
+import os
+import streamlit as st # frontend
+from dotenv import load_dotenv # retrive Important data
+from groq import Groq
